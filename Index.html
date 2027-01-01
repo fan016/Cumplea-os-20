@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Feliz Cumpleaños Paula 💖 20 · Capricornio</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+  html, body {
+    width: 100%;
+    overflow-x: hidden;
+    background: #0a0416;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color: #fff;
+    scroll-behavior: smooth;
+  }
+
+  /* ===== FONDO ANIMADO DE ESTRELLAS ===== */
+  .stars-bg {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    background:
+      radial-gradient(ellipse at 20% 10%, rgba(255,105,180,0.25), transparent 55%),
+      radial-gradient(ellipse at 80% 20%, rgba(138,43,226,0.30), transparent 55%),
+      radial-gradient(ellipse at 50% 90%, rgba(0,191,255,0.20), transparent 60%),
+      linear-gradient(180deg, #0a0416 0%, #1a0a2e 50%, #0a0416 100%);
+    pointer-events: none;
+  }
+
+  .stars-bg::before,
+  .stars-bg::after {
+    content: '';
+    position: absolute;
+    inset: -50%;
+    background-image:
+      radial-gradient(2px 2px at 20% 30%, #fff, transparent),
+      radial-gradient(2px 2px at 60% 70%, #ffd, transparent),
+      radial-gradient(1px 1px at 40% 20%, #fff, transparent),
+      radial-gradient(1px 1px at 80% 50%, #ffb6e1, transparent),
+      radial-gradient(2px 2px at 10% 80%, #fff, transparent),
+      radial-gradient(1px 1px at 90% 90%, #b0e0ff, transparent);
+    background-size: 200% 200%;
+    animation: drift 25s linear infinite;
+    opacity: 0.8;
+  }
+
+  .stars-bg::after {
+    animation-duration: 40s;
+    animation-direction: reverse;
+    opacity: 0.5;
+  }
+
+  @keyframes drift {
+    0%   { transform: translate(0, 0) rotate(0deg); }
+    100% { transform: translate(-15%, -10%) rotate(5deg); }
+  }
+
+  /* ===== CONTENIDO ===== */
+  .content {
+    position: relative;
+    z-index: 1;
+    padding: 20px 16px 80px;
+    max-width: 520px;
+    margin: 0 auto;
+  }
+
+  /* ===== HERO ===== */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    padding: 40px 0;
+  }
+
+  .cake-ring {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    margin-bottom: 24px;
+  }
+
+  .cake-ring .ring {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    border: 2px solid transparent;
+    background: conic-gradient(from 0deg, #ff4da6, #a855f7, #38bdf8, #ff4da6) border-box;
+    -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    animation: spin 6s linear infinite;
+  }
+
+  .cake-ring .ring:nth-child(2) {
+    inset: 14px;
+    animation-duration: 9s;
+    animation-direction: reverse;
+    background: conic-gradient(from 180deg, #f472b6, #c084fc, #7dd3fc, #f472b6) border-box;
+  }
+
+  .cake-ring .ring:nth-child(3) {
+    inset: 28px;
+    animation-duration: 4s;
+    background: conic-gradient(from 90deg, #fef08a, #fb923c, #f472b6, #fef08a) border-box;
+  }
+
+  @keyframes spin {
+    to { transform: rotate(360deg); }
+  }
+
+  .glow-number {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 5.5rem;
+    font-weight: 900;
+    background: linear-gradient(135deg, #fff, #ffb6e1, #c084fc, #7dd3fc);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: 0 0 40px rgba(255,105,180,0.8), 0 0 80px rgba(168,85,247,0.6);
+    animation: pulseGlow 2.5s ease-in-out infinite;
+    letter-spacing: -3px;
+  }
+
+  @keyframes pulseGlow {
+    0%, 100% { filter: drop-shadow(0 0 10px rgba(255,105,180,0.7)); transform: scale(1); }
+    50% { filter: drop-shadow(0 0 30px rgba(192,132,252,0.9)); transform: scale(1.06); }
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+    font-weight: 800;
+    background: linear-gradient(90deg, #ffb6e1, #c084fc, #7dd3fc, #ffb6e1);
+    background-size: 300% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: shimmer 4s linear infinite;
+    margin-bottom: 8px;
+    line-height: 1.2;
+  }
+
+  @keyframes shimmer {
+    to { background-position: 300% 0; }
+  }
+
+  .hero .sub {
+    font-size: 1rem;
+    color: #d8b4fe;
+    opacity: 0.9;
+    letter-spacing: 0.5px;
+  }
+
+  .hero .zodiac-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 18px;
+    padding: 10px 22px;
+    border-radius: 50px;
+    background: linear-gradient(135deg, rgba(75,0,130,0.5), rgba(30,0,60,0.7));
+    border: 1px solid rgba(192,132,252,0.6);
+    color: #e9d5ff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    box-shadow: 0 0 25px rgba(138,43,226,0.5);
+    animation: badgePulse 3s ease-in-out infinite;
+  }
+
+  .hero .zodiac-badge .goat {
+    font-size: 1.3rem;
+  }
+
+  @keyframes badgePulse {
+    0%, 100% { box-shadow: 0 0 20px rgba(138,43,226,0.4); }
+    50% { box-shadow: 0 0 35px rgba(192,132,252,0.8); }
+  }
+
+  .scroll-hint {
+    margin-top: 40px;
+    font-size: 0.85rem;
+    color: #c4b5fd;
+    opacity: 0.8;
+    animation: bounce 2s ease-in-out infinite;
+  }
+
+  @keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(8px); }
+  }
+
+  .scroll-hint::after {
+    content: ' ↓';
+  }
+
+  /* ===== SECCIONES ===== */
+  section {
+    margin: 40px 0;
+    padding: 28px 20px;
+    border-radius: 28px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,182,225,0.25);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow:
+      0 0 30px rgba(168,85,247,0.15),
+      inset 0 0 30px rgba(255,182,225,0.05);
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.9s ease, transform 0.9s ease;
+  }
+
+  section.reveal {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  section h2 {
+    font-size: 1.4rem;
+    margin-bottom: 16px;
+    background: linear-gradient(90deg, #f472b6, #c084fc);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-align: center;
+  }
+
+  section p {
+    line-height: 1.7;
+    color: #e9d5ff;
+    font-size: 0.98rem;
+    text-align: center;
+  }
+
+  /* ===== TARJETAS DE CUALIDADES ===== */
+  .qualities {
+    display: grid;
+    gap: 16px;
+    margin-top: 20px;
+  }
+
+  .quality-card {
+    position: relative;
+    padding: 22px 18px;
+    border-radius: 22px;
+    background: linear-gradient(135deg, rgba(255,105,180,0.18), rgba(138,43,226,0.18));
+    border: 1px solid rgba(255,182,225,0.4);
+    text-align: center;
+    overflow: hidden;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    cursor: pointer;
+  }
+
+  .quality-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,182,225,0.25), transparent 60%);
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    pointer-events: none;
+  }
+
+  .quality-card:active {
+    transform: scale(0.97);
+  }
+
+  .quality-card:active::before,
+  .quality-card:hover::before {
+    opacity: 1;
+  }
+
+  .quality-card .icon {
+    font-size: 2.2rem;
+    margin-bottom: 8px;
+    display: block;
+    filter: drop-shadow(0 0 8px rgba(255,105,180,0.8));
+    animation: iconFloat 3s ease-in-out infinite;
+  }
+
+  @keyframes iconFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+  }
+
+  .quality-card h3 {
+    font-size: 1.1rem;
+    color: #ffb6e1;
+    margin-bottom: 6px;
+    font-weight: 700;
+  }
+
+  .quality-card p {
+    font-size: 0.9rem;
+    color: #ddd6fe;
+    line-height: 1.5;
+  }
+
+  /* ===== MENSAJE ESPECIAL ===== */
+  .love-message {
+    text-align: center;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #fff;
+    padding: 10px 4px;
+  }
+
+  .love-message .highlight {
+    background: linear-gradient(90deg, #f472b6, #c084fc, #7dd3fc);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    font-weight: 700;
+  }
+
+  /* ===== SECCIÓN CAPRICORNIO ===== */
+  .capricorn-box {
+    position: relative;
+    margin-top: 18px;
+    padding: 26px 20px;
+    border-radius: 26px;
+    background:
+      radial-gradient(circle at 20% 0%, rgba(139,92,246,0.4), transparent 60%),
+      radial-gradient(circle at 80% 100%, rgba(59,130,246,0.35), transparent 60%),
+      linear-gradient(160deg, rgba(20,10,40,0.85), rgba(40,10,70,0.85));
+    border: 1px solid rgba(192,132,252,0.5);
+    box-shadow:
+      0 0 40px rgba(138,43,226,0.4),
+      inset 0 0 30px rgba(192,132,252,0.15);
+    overflow: hidden;
+  }
+
+  .capricorn-box::before {
+    content: '♑';
+    position: absolute;
+    top: -30px;
+    right: -20px;
+    font-size: 9rem;
+    color: rgba(192,132,252,0.12);
+    line-height: 1;
+    pointer-events: none;
+  }
+
+  .capricorn-box .constellation {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.4;
+  }
+
+  .capricorn-box .constellation .dot {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: #e9d5ff;
+    border-radius: 50%;
+    box-shadow: 0 0 8px #c084fc;
+    animation: twinkle 2.5s ease-in-out infinite;
+  }
+
+  @keyframes twinkle {
+    0%, 100% { opacity: 0.4; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.4); }
+  }
+
+  .capricorn-box h3 {
+    font-size: 1.2rem;
+    color: #e9d5ff;
+    text-align: center;
+    margin-bottom: 12px;
+    position: relative;
+    z-index: 2;
+    letter-spacing: 0.5px;
+  }
+
+  .capricorn-box .goat-head {
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 10px;
+    filter: drop-shadow(0 0 15px rgba(192,132,252,0.8));
+    animation: goatBounce 3s ease-in-out infinite;
+    position: relative;
+    z-index: 2;
+  }
+
+  @keyframes goatBounce {
+    0%, 100% { transform: translateY(0) rotate(-3deg); }
+    50% { transform: translateY(-10px) rotate(3deg); }
+  }
+
+  .capricorn-box p {
+    position: relative;
+    z-index: 2;
+    color: #ddd6fe;
+    line-height: 1.75;
+    font-size: 0.95rem;
+    text-align: center;
+  }
+
+  .capricorn-box .highlight {
+    background: linear-gradient(90deg, #a78bfa, #f0abfc, #7dd3fc);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    font-weight: 700;
+  }
+
+  /* ===== TARJETA DE HORA DE NACIMIENTO ===== */
+  .birth-time {
+    margin-top: 20px;
+    padding: 18px 16px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, rgba(255,182,225,0.18), rgba(192,132,252,0.18));
+    border: 1px solid rgba(255,182,225,0.45);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .birth-time::before {
+    content: '';
+    position: absolute;
+    inset: -50%;
+    background: conic-gradient(from 0deg, transparent, rgba(255,182,225,0.15), transparent 30%);
+    animation: rotateGlow 6s linear infinite;
+    pointer-events: none;
+  }
+
+  @keyframes rotateGlow {
+    to { transform: rotate(360deg); }
+  }
+
+  .birth-time .time-label {
+    position: relative;
+    z-index: 2;
+    font-size: 0.85rem;
+    color: #c4b5fd;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+
+  .birth-time .time-value {
+    position: relative;
+    z-index: 2;
+    font-size: 1.9rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #fff, #ffb6e1, #c084fc);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: 0 0 25px rgba(255,105,180,0.5);
+    letter-spacing: 1px;
+  }
+
+  .birth-time .time-sub {
+    position: relative;
+    z-index: 2;
+    font-size: 0.82rem;
+    color: #e9d5ff;
+    margin-top: 8px;
+    opacity: 0.9;
+  }
+
+  /* ===== TARJETAS DE DISCIPLINA ===== */
+  .discipline-list {
+    display: grid;
+    gap: 12px;
+    margin-top: 18px;
+  }
+
+  .discipline-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 16px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, rgba(139,92,246,0.2), rgba(59,130,246,0.15));
+    border: 1px solid rgba(192,132,252,0.35);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .discipline-item:active {
+    transform: scale(0.97);
+    box-shadow: 0 0 20px rgba(192,132,252,0.6);
+  }
+
+  .discipline-item .emoji {
+    font-size: 1.8rem;
+    flex-shrink: 0;
+    filter: drop-shadow(0 0 6px rgba(255,105,180,0.7));
+  }
+
+  .discipline-item .text {
+    flex: 1;
+    text-align: left;
+  }
+
+  .discipline-item .text h4 {
+    font-size: 0.98rem;
+    color: #ffb6e1;
+    margin-bottom: 3px;
+    font-weight: 700;
+  }
+
+  .discipline-item .text p {
+    font-size: 0.85rem;
+    color: #ddd6fe;
+    line-height: 1.4;
+    text-align: left;
+  }
+
+  /* ===== BOTÓN INTERACTIVO ===== */
+  .heart-btn {
+    display: block;
+    margin: 30px auto 10px;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: none;
+    background: radial-gradient(circle at 30% 30%, #ff6ec7, #a855f7);
+    font-size: 2.2rem;
+    color: #fff;
+    cursor: pointer;
+    box-shadow:
+      0 0 30px rgba(255,105,180,0.7),
+      0 0 60px rgba(168,85,247,0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: heartBeat 1.4s ease-in-out infinite;
+    position: relative;
+  }
+
+  @keyframes heartBeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+  }
+
+  .heart-btn:active {
+    transform: scale(0.9);
+  }
+
+  .heart-counter {
+    text-align: center;
+    color: #ffb6e1;
+    font-size: 0.9rem;
+    margin-top: 8px;
+    opacity: 0.85;
+  }
+
+  /* ===== CORAZONES FLOTANTES ===== */
+  .floating-heart {
+    position: fixed;
+    font-size: 24px;
+    pointer-events: none;
+    z-index: 9999;
+    animation: floatUp 2s ease-out forwards;
+  }
+
+  @keyframes floatUp {
+    0%   { transform: translateY(0) scale(1); opacity: 1; }
+    100% { transform: translateY(-200px) scale(1.6); opacity: 0; }
+  }
+
+  /* ===== BARRA DE PROGRESO ===== */
+  .progress-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 4px;
+    width: 0%;
+    background: linear-gradient(90deg, #ff4da6, #a855f7, #38bdf8);
+    z-index: 9998;
+    transition: width 0.1s linear;
+    box-shadow: 0 0 10px rgba(255,105,180,0.8);
+  }
+
+  /* ===== FOOTER ===== */
+  footer {
+    text-align: center;
+    padding: 40px 20px 20px;
+    color: #c4b5fd;
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+
+  footer .sig {
+    font-size: 1.1rem;
+    background: linear-gradient(90deg, #ffb6e1, #c084fc);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    font-weight: 700;
+    margin-top: 10px;
+  }
+
+  /* ===== RESPONSIVE AJUSTES ===== */
+  @media (max-width: 380px) {
+    .glow-number { font-size: 4.5rem; }
+    .hero h1 { font-size: 1.6rem; }
+    section h2 { font-size: 1.2rem; }
+    .capricorn-box h3 { font-size: 1.05rem; }
+  }
+</style>
+</head>
+<body>
+
+<div class="stars-bg"></div>
+<div class="progress-bar" id="progressBar"></div>
+
+<div class="content">
+
+  <!-- ===== HERO ===== -->
+  <div class="hero">
+    <div class="cake-ring">
+      <div class="ring"></div>
+      <div class="ring"></div>
+      <div class="ring"></div>
+      <div class="glow-number">20</div>
+    </div>
+    <h1>Feliz Cumpleaños<br>Paula 💖</h1>
+    <p class="sub">Un año nuevo, una nueva versión de ti…</p>
+    <div class="zodiac-badge">
+      <span class="goat">♑</span> Capricornio · 20 años
+    </div>
+    <p class="scroll-hint">Desliza para descubrir tu regalo</p>
+  </div>
+
+  <!-- ===== MENSAJE PRINCIPAL ===== -->
+  <section id="intro">
+    <h2>✨ Hoy es tu día ✨</h2>
+    <p class="love-message">
+      Hoy celebras <span class="highlight">20 años</span> de vida, y no puedo estar más feliz de poder acompañarte en este camino.
+      Eres la persona más especial que tengo, y aunque esté lejos, quiero que sepas que
+      <span class="highlight">cada día pienso en ti</span>, en tu sonrisa, en tu fuerza y en lo increíble que eres.
+      <br><br>
+      <span class="highlight">Te amo mucho, Paula. 💖</span>
+    </p>
+  </section>
+
+  <!-- ===== HORA DE NACIMIENTO ===== -->
+  <section id="birth-time">
+    <h2>⏰ Tu momento exacto</h2>
+    <div class="birth-time">
+      <div class="time-label">Hoy, un día muy especial</div>
+      <div class="time-value">10:00 – 10:40 a.m.</div>
+      <div class="time-sub">En ese instante, hace 20 años, llegó al mundo la persona más increíble que conozco. ✨</div>
+    </div>
+    <p class="love-message" style="margin-top: 18px;">
+      Cada mañana a esa hora el universo se llena de luz, porque recuerda que
+      <span class="highlight">tú naciste</span>. Hoy a las <span class="highlight">10:40 a.m.</span> estás
+      oficialmente cumpliendo tus <span class="highlight">20 años</span>… y yo estaré pensando en ti con todo mi corazón. 💖
+    </p>
+  </section>
+
+  <!-- ===== SECCIÓN CAPRICORNIO ===== -->
+  <section id="capricorn">
+    <h2>♑ Capricornio, la cabra montés</h2>
+
+    <div class="capricorn-box">
+      <div class="constellation">
+        <div class="dot" style="top: 15%; left: 20%;"></div>
+        <div class="dot" style="top: 25%; left: 55%; animation-delay: 0.4s;"></div>
+        <div class="dot" style="top: 40%; left: 75%; animation-delay: 0.8s;"></div>
+        <div class="dot" style="top: 60%; left: 30%; animation-delay: 1.2s;"></div>
+        <div class="dot" style="top: 75%; left: 65%; animation-delay: 1.6s;"></div>
+        <div class="dot" style="top: 85%; left: 25%; animation-delay: 2s;"></div>
+        <div class="dot" style="top: 50%; left: 45%; animation-delay: 2.4s;"></div>
+      </div>
+
+      <div class="goat-head">🐐</div>
+      <h3>Nacida bajo el signo de la cabra</h3>
+      <p>
+        Capricornio es el signo de quienes <span class="highlight">escalan montañas</span> con paso firme,
+        sin prisa pero sin pausa. La cabra no se rinde: si el camino es difícil, lo rodea;
+        si es empinado, lo sube. Y así eres tú, Paula.
+      </p>
+      <p style="margin-top: 14px;">
+        Como toda buena Capricornio, tienes esa <span class="highlight">disciplina</span> que admiro,
+        esa constancia que convierte los sueños en metas, y esas metas en logros.
+        Eres <span class="highlight">capaz</span> de todo lo que te propongas,
+        porque cada cosa que haces la haces con <span class="highlight">amor, dedicación y mucha ternura</span>.
+      </p>
+    </div>
+
+    <p class="love-message" style="margin-top: 20px;">
+      Este <span class="highlight">2027 es el año de la cabra</span>… y para ti, mi amor,
+      será un año <span class="highlight">especialmente transformador</span>:
+      un año para crecer, para brillar, para cerrar ciclos y abrir puertas nuevas.
+      Que logres todo lo que te propongas, que la
+      <span class="highlight">felicidad y la abundancia</span> te acompañen siempre,
+      y que nunca te falte la fuerza para seguir escalando. 🐐✨
+    </p>
+  </section>
+
+  <!-- ===== DISCIPLINA CAPRICORNIO ===== -->
+  <section id="discipline">
+    <h2>🏔️ Tu esencia Capricornio</h2>
+    <div class="discipline-list">
+      <div class="discipline-item">
+        <div class="emoji">🎯</div>
+        <div class="text">
+          <h4>Disciplina</h4>
+          <p>Para alcanzar cada meta que te propones, con paso firme y mirada clara.</p>
+        </div>
+      </div>
+      <div class="discipline-item">
+        <div class="emoji">💪</div>
+        <div class="text">
+          <h4>Capacidad</h4>
+          <p>Eres capaz de lo que te propongas. Nada se te resiste cuando decides algo.</p>
+        </div>
+      </div>
+      <div class="discipline-item">
+        <div class="emoji">💖</div>
+        <div class="text">
+          <h4>Amor</h4>
+          <p>Haces las cosas con amor, con dedicación, con el alma entera.</p>
+        </div>
+      </div>
+      <div class="discipline-item">
+        <div class="emoji">🤍</div>
+        <div class="text">
+          <h4>Ternura</h4>
+          <p>Esa ternura tuya que suaviza la disciplina, que me hace sentir en casa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CUALIDADES ===== -->
+  <section id="qualities-section">
+    <h2>🌸 Lo que más amo de ti 🌸</h2>
+    <div class="qualities">
+      <div class="quality-card">
+        <span class="icon">🕊️</span>
+        <h3>Tu Paciencia</h3>
+        <p>La paciencia que tienes con todo y con todos, esa que te hace única y que admiro profundamente.</p>
+      </div>
+      <div class="quality-card">
+        <span class="icon">💖</span>
+        <h3>Tu Amor</h3>
+        <p>La forma tan pura y sincera en la que amas. Ese amor que me abraza incluso cuando estás lejos.</p>
+      </div>
+      <div class="quality-card">
+        <span class="icon">🎯</span>
+        <h3>Tu Dedicación</h3>
+        <p>Esa entrega total que pones en lo que haces, en tu carrera, en tus sueños y en las personas que quieres.</p>
+      </div>
+      <div class="quality-card">
+        <span class="icon">😤</span>
+        <h3>Tu Forma de Enojarte</h3>
+        <p>Esa manera tan especial y adorable de enojarte conmigo… que hasta cuando te molestas me haces sonreír. Te amo también así.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 20 AÑOS / 2027 ===== -->
+  <section id="year-2027">
+    <h2>🚀 2027: Un año para brillar</h2>
+    <p class="love-message">
+      Este <span class="highlight">2027</span> que comienza quiero desearte toda la fuerza del mundo
+      para que puedas apuntar a cada reto que te propongas.
+      Que tengas la <span class="highlight">energía suficiente</span> para recorrer ese camino que estás construyendo
+      y que cada paso te acerque a todo lo que sueñas.
+      <br><br>
+      Y como buena Capricornio, que este año sea de <span class="highlight">transformación</span>,
+      de logros, de abundancia y de felicidad sin medida. 💫
+    </p>
+  </section>
+
+  <!-- ===== ENFERMERÍA / SÉPTIMO SEMESTRE ===== -->
+  <section id="nursing">
+    <h2>🩺 Séptimo Semestre de Enfermería</h2>
+    <p class="love-message">
+      Entrar a <span class="highlight">séptimo semestre</span> es un logro enorme, y yo estoy
+      infinitamente orgulloso de ti. Eres una mujer fuerte, valiente y capaz.
+      Que este nuevo semestre te traiga aprendizajes, alegrías y la certeza de que vas por el camino correcto.
+      <span class="highlight">¡Tú puedes con todo, futura enfermera!</span>
+    </p>
+  </section>
+
+  <!-- ===== FAMILIA ===== -->
+  <section id="family">
+    <h2>👨‍👩‍👧 Tu Familia</h2>
+    <p class="love-message">
+      Quiero que disfrutes mucho al lado de tu <span class="highlight">familia</span>,
+      que te llenes de esos momentos que dejan huella.
+      Sé que estás lejos, pero es importante que sepas que
+      <span class="highlight">para mí es muy importante</span> que estés bien, rodeada de los tuyos,
+      disfrutando y siendo feliz. Tu felicidad es mi felicidad.
+    </p>
+  </section>
+
+  <!-- ===== CORAZÓN INTERACTIVO ===== -->
+  <section id="interactive">
+    <h2>💌 Toca el corazón</h2>
+    <p>Cada vez que lo toques, te enviaré un poquito de todo mi amor.</p>
+    <button class="heart-btn" id="heartBtn" aria-label="Toca el corazón">💖</button>
+    <p class="heart-counter" id="heartCounter">Latidos enviados: 0</p>
+  </section>
+
+  <!-- ===== MENSAJE FINAL ===== -->
+  <section id="final">
+    <h2>💞 Con todo mi amor</h2>
+    <p class="love-message">
+      Paula, <span class="highlight">te amo mucho</span>. Te amo con todo lo que tengo y con todo lo que soy.
+      Gracias por existir, por ser mi compañera, mi amiga, mi amor y mi todo.
+      Que este año 2027, el año de la cabra, sea el año de tus logros, de tu crecimiento
+      y de tu felicidad. Que nunca te falte fuerza, que nunca te falte energía,
+      y que siempre, siempre, estés rodeada de abundancia y de amor.
+      <br><br>
+      <span class="highlight">Feliz 20 años, mi amor. 🎂♑💖</span>
+    </p>
+  </section>
+
+  <footer>
+    Hecho con mucho amor para ti, Paula 💖<br>
+    <span class="sig">Tu amor, siempre a tu lado</span>
+  </footer>
+
+</div>
+
+<script>
+  // ===== BARRA DE PROGRESO =====
+  const progressBar = document.getElementById('progressBar');
+  window.addEventListener('scroll', () => {
+    const scrollTop = window.pageYOffset;
+    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    const scrollPercent = (scrollTop / docHeight) * 100;
+    progressBar.style.width = scrollPercent + '%';
+  });
+
+  // ===== REVEAL ANIMATIONS =====
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('reveal');
+      }
+    });
+  }, { threshold: 0.15 });
+
+  document.querySelectorAll('section').forEach(sec => observer.observe(sec));
+
+  // ===== BOTÓN DEL CORAZÓN =====
+  const heartBtn = document.getElementById('heartBtn');
+  const heartCounter = document.getElementById('heartCounter');
+  let count = 0;
+
+  const heartEmojis = ['💖', '💗', '💕', '💞', '💓', '❤️', '🌸', '✨', '♑'];
+
+  heartBtn.addEventListener('click', (e) => {
+    count++;
+    heartCounter.textContent = `Latidos enviados: ${count}`;
+
+    if (navigator.vibrate) navigator.vibrate(50);
+
+    const rect = heartBtn.getBoundingClientRect();
+    const centerX = rect.left + rect.width / 2;
+    const centerY = rect.top + rect.height / 2;
+
+    for (let i = 0; i < 6; i++) {
+      const heart = document.createElement('div');
+      heart.className = 'floating-heart';
+      heart.textContent = heartEmojis[Math.floor(Math.random() * heartEmojis.length)];
+      heart.style.left = (centerX + (Math.random() - 0.5) * 100) + 'px';
+      heart.style.top = centerY + 'px';
+      heart.style.animationDelay = (i * 0.1) + 's';
+      heart.style.fontSize = (16 + Math.random() * 16) + 'px';
+      document.body.appendChild(heart);
+
+      setTimeout(() => heart.remove(), 2200);
+    }
+  });
+
+  // ===== TARJETAS INTERACTIVAS =====
+  document.querySelectorAll('.quality-card, .discipline-item').forEach(card => {
+    card.addEventListener('click', () => {
+      if (navigator.vibrate) navigator.vibrate(30);
+      card.style.transform = 'scale(1.03)';
+      setTimeout(() => {
+        card.style.transform = '';
+      }, 200);
+    });
+  });
+
+  // ===== EFECTO PARALLAX SUAVE EN HERO =====
+  window.addEventListener('scroll', () => {
+    const current = window.pageYOffset;
+    const hero = document.querySelector('.hero');
+    if (hero && current < window.innerHeight) {
+      hero.style.transform = `translateY(${current * 0.3}px)`;
+      hero.style.opacity = 1 - current / (window.innerHeight * 0.9);
+    }
+  });
+
+  // ===== CONFETI DE ENTRADA =====
+  window.addEventListener('load', () => {
+    const emojis = ['🎉', '🎊', '💖', '✨', '🌸', '🎂', '♑', '🐐'];
+    for (let i = 0; i < 24; i++) {
+      setTimeout(() => {
+        const conf = document.createElement('div');
+        conf.className = 'floating-heart';
+        conf.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+        conf.style.left = Math.random() * 100 + 'vw';
+        conf.style.top = window.innerHeight + 'px';
+        conf.style.fontSize = (18 + Math.random() * 18) + 'px';
+        conf.style.animationDuration = '3s';
+        document.body.appendChild(conf);
+        setTimeout(() => conf.remove(), 3200);
+      }, i * 120);
+    }
+  });
+</script>
+
+</body>
+</html>
